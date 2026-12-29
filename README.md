@@ -1,0 +1,39 @@
+<img src="logo.svg" width="96" alt="Fluss Pro">
+
+# Fluss Pro
+
+Aplica curvas de aceleração direto nos keyframes do **Premiere Pro 2027**, sem copiar nem colar atributos. Gratuito.
+
+É o [Fluss](https://github.com/FelyxArk/fluss) feito para o Premiere 2027. Para o Premiere 2025 e 2026, continue usando o Fluss.
+
+## O que ele faz
+
+- **Aplicar direto:** desenhe a curva e clique em Aplicar. Os tempos e os valores dos keyframes continuam os mesmos, e um Ctrl+Z desfaz.
+- **Só o selecionado:** a curva vai para os keyframes marcados no Effect Controls, em uma ou mais propriedades.
+- **Suas curvas:** as curvas salvas ficam numa linha que rola para o lado. Ctrl + scroll muda o tamanho.
+
+## Instalar
+
+Pelo [Frey Hub](https://github.com/FelyxArk/frey-hub/releases/latest) (0.1.31 ou mais novo), ou à mão:
+
+1. Baixe o zip da [última versão](https://github.com/FelyxArk/fluss-pro/releases/latest) e extraia inteiro para uma pasta.
+2. Feche o Premiere e abra `Instalar.cmd`.
+3. Abra o Premiere: **Window > Extensions > Fluss Pro**.
+
+Para remover, feche o Premiere e abra `Remover.cmd`.
+
+## Bom saber
+
+- Só Windows, por enquanto.
+- O Fluss Pro entra no lugar do Fluss, e as suas curvas salvas continuam. Dá para voltar ao Fluss instalando-o de novo.
+- Áudio, keyframes Hold e Position com caminho desenhado à mão ainda usam o jeito do Fluss, com cópia e colagem.
+- O motor é instalado pelo Creative Cloud. Se ele faltar ou falhar, o instalador copia o motor direto para os plug-ins do Premiere.
+- A extensão não tem assinatura da Adobe. O instalador liga a opção do Premiere que aceita extensões assim (`PlayerDebugMode`, CSXS.11 a CSXS.14), que vale para todas as extensões CEP do seu usuário do Windows.
+
+## English
+
+Fluss Pro applies easing curves straight to the selected keyframes in **Premiere Pro 2027** (Windows), with no copying or pasting of attributes. It is free and takes the place of [Fluss](https://github.com/FelyxArk/fluss); your saved curves stay. Install it with [Frey Hub](https://github.com/FelyxArk/frey-hub/releases/latest), or download the zip, extract it, close Premiere and run `Instalar.cmd`. For Premiere 2025 and 2026, keep using Fluss.
+
+---
+
+Apache 2.0, de Felix ([FelyxArk](https://github.com/FelyxArk)). Projeto independente, sem vínculo com a Adobe.
