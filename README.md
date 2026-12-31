@@ -11,6 +11,7 @@ Aplica curvas de aceleração direto nos keyframes do **Premiere Pro 2027**, sem
 - **Aplicar direto:** desenhe a curva e clique em Aplicar. Os tempos e os valores dos keyframes continuam os mesmos, e um Ctrl+Z desfaz.
 - **Só o selecionado:** a curva vai para os keyframes marcados no Effect Controls, em uma ou mais propriedades.
 - **Suas curvas:** as curvas salvas ficam numa linha que rola para o lado. Ctrl + scroll muda o tamanho.
+- **Atalhos:** na engrenagem ao lado do Aplicar, escolha uma tecla ou um botão lateral do mouse para abrir o Fluss Pro e outro para aplicar a curva do gráfico. Eles vêm desligados e só funcionam com o Premiere na frente.
 
 ## Instalar
 
@@ -32,7 +33,7 @@ Para remover, feche o Premiere e abra `Remover.cmd`.
 
 ## English
 
-Fluss Pro applies easing curves straight to the selected keyframes in **Premiere Pro 2027** (Windows), with no copying or pasting of attributes. It is free and takes the place of [Fluss](https://github.com/FelyxArk/fluss); your saved curves stay. Install it with [Frey Hub](https://github.com/FelyxArk/frey-hub/releases/latest), or download the zip, extract it, close Premiere and run `Instalar.cmd`. For Premiere 2025 and 2026, keep using Fluss.
+Fluss Pro applies easing curves straight to the selected keyframes in **Premiere Pro 2027** (Windows), with no copying or pasting of attributes. It is free and takes the place of [Fluss](https://github.com/FelyxArk/fluss); your saved curves stay. The gear next to Apply sets a key or side mouse button to open it and another to apply the curve. Install it with [Frey Hub](https://github.com/FelyxArk/frey-hub/releases/latest), or download the zip, extract it, close Premiere and run `Instalar.cmd`. For Premiere 2025 and 2026, keep using Fluss.
 
 ---
 
