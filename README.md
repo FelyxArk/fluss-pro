@@ -2,9 +2,8 @@
 
 # Fluss Pro
 
-Aplica curvas de aceleração direto nos keyframes do **Premiere Pro 25.6, 2026 e 2027**, sem copiar nem colar atributos. Gratuito.
+O primeiro aplicador de curvas verdadeiras. Aplica curvas de aceleraçãodireto nos keyframes do **Premiere Pro 25.6, 2026 e 2027**, sem copiar nem colar atributos. Gratuito.
 
-É o [Fluss](https://github.com/FelyxArk/fluss) feito para as versões novas do Premiere. Para versões anteriores ao 25.6, continue usando o Fluss.
 
 ## O que ele faz
 
